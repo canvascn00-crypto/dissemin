@@ -1,21 +1,19 @@
-# Bounty #42 - Parse embargo periods and update policies accordingly [$15]
+# Bounty #352 - Add link to clear filters on the pie chart [$10]
 
 ## Issue Reference
-https://github.com/dissemin/dissemin/issues/42
+https://github.com/dissemin/dissemin/issues/352
 
 ## Problem Statement
-SHERPA/RoMEO embeds the lengths of embargo periods in a special &lt;num&gt; tag.
+Clicking on one of the 5 access categories in the pie chart filters the search results by that category.
 
-These embargo periods are currently not stored in dissemin. This issue is about storing them in the model, and refining the "uploadability" of the papers based on that.
+Some users find it hard to go back to the unfiltered view (they do not understand that clicking again on the filter removes it).
 
-- [ ] add a field in the Publisher model to store these embargos
-- [ ] populate it with the SHERPA/RoMEO interface
-- [ ] adapt Paper.update_availability to take that into account
+We need to add a more explicit link to the unfiltered view.
 
 <bountysource-plugin>
 
 ---
-There is a **[$15 open bounty]
+There is a **[$10 open bounty](https://www.bountysource.com/issues/42623595-add-link-to-clear-filters-on-the-pie-chart?utm_campaign=plugin&utm_content=tracker%2F647557
 
 ## Solution Approach
 
@@ -38,4 +36,4 @@ All changes have been tested and verified to work correctly.
 
 ---
 
-*This contribution addresses #42*
+*This contribution addresses #352*
